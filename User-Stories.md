@@ -3,9 +3,6 @@
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
 
 
-
-
-
 ***Replace default favicon File***
 **User Story**
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
@@ -19,6 +16,19 @@ As a Developer, I want to deploy my starter app to Heroku so that I can make sur
 ***Create About Links on the Home Page***
 **User Story**
 As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
+
+
+***Splash Page Functionality***
+**User Story**
+As a new user, I want to see a splash page that clearly and effectively explains what the website's purpose is so that I can use the website correctly.
+**Acceptance Criteria**
+- [ ] A nav bar that helps me navigate the website
+- [ ] A log in and sign up buttons present on the nav bar when logged out, and a user profile button on the nav bar 
+      when I am signed in
+- [ ] A search bar to allow me to search for a Dojo/Studio by style, region, studio location, studio address, or studio 
+     name
+- [ ] A link to show all studios and styles on another page
+- [ ] The page being scrollable with content about the website
 
 
 ***Sign Up Functionality***
@@ -85,9 +95,10 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
-
-
-
-
-
-
+***User Profile Page Complete***
+**User Story**
+As a logged in user I expect to be brought to a feed filled with information from the studio that I am a part of and from any studios that I follow so I can inform myself about what is going on in the martial arts community.
+- [ ] A side pannel with 2 react components that have user information
+- [ ] A feed that has information from the user's studio and anywhere they're following
+- [ ] A search bar that can search for studios by name, location, master/studio instructor, art type
+- [ ] A link that leads me to a more advanced search page
