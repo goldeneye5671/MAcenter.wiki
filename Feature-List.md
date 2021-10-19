@@ -1,13 +1,13 @@
 # MAcenter Feature List
 
-## - New Account Creation, login, log out, and guest/demo login -
+## New Account Creation, login, log out, and guest/demo login -
 - Users can sign up, log in, and log out.
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in.
 - Logged-in users are directed to their own home page.
 - Logged-in users can edit or delete their account
 
-## - Studios
+## Studios
 - Logged-in users can create a studio page
 - the Logged-in user that created the studio can update or delete the studio
 - Users can visit the studio page
