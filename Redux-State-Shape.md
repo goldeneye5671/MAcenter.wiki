@@ -5,6 +5,14 @@
         {
             userId:
                 {
+                    id,
+                    first_name
+                    last_name,
+                    email,
+                    bio,
+                    martial_art,
+                    studio_name,
+                    photos: {photo_id, photo_url}
                 }
             }
     users:
@@ -14,10 +22,11 @@
                     {
                         first_name,
                         last_name,
-                        bio,
                         email,
+                        bio,
                         martial_art,
-                        studio_name
+                        studio_name,
+                        photos: {photo_id, photo_url}
                     }
         ]
     studios:
