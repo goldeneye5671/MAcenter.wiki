@@ -141,4 +141,4 @@ Database Schema
 | description           | text          | not null              |
 | start_time            | datetime      | not null              |
 | end_time              | datetime      | not null              |
- 
+ ![Database Diagram visual](https://github.com/goldeneye5671/MAcenter/blob/main/Screen%20Shot%202021-10-20%20at%205.51.23%20AM.png)
