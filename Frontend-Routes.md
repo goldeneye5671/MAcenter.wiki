@@ -18,10 +18,6 @@
 ***Basic Search Page*** - ```/search```
 * Loads the search page
 
-### Advanced Search page
-
-***Advanced Search page*** - ```/search-advanced```
-* Loads the advanced search page
 
 ### User profile page
 
@@ -37,15 +33,8 @@
 
 ### home page
 
-***User Feed*** - ```/```
-* Loads a specific user's feed
-
 ***Review Form*** - ```/reviews/new```
 * Loads a new review form
 
 ***Studio Form*** - ```/studios/new```
 * Loads a new studio form
-
-***Martial Art Form*** - ```/martial-arts/new```
-* Loads a new martial arts form
-
